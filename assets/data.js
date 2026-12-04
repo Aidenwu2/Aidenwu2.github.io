@@ -27,7 +27,7 @@ const SITE = {
   metrics: [
     { value: "12",  label: { en: "peer-reviewed articles", zh: "篇同行评审论文" } },
     { value: "10",  label: { en: "SSCI-indexed", zh: "篇 SSCI 收录" } },
-    { value: "128", label: { en: "citations", zh: "次被引" } },
+    { value: "132", label: { en: "citations", zh: "次被引" } },
     { value: "3",   label: { en: "grants as PI", zh: "项主持课题" } },
   ],
   metricsNote: {
@@ -132,6 +132,13 @@ const SITE = {
    * role badge is bilingual. "lead" highlights the entry.
    * Wu's name in the authors string is wrapped in <b>...</b>.        */
   publications: [
+    { year: 2026, date: { en: "Forthcoming", zh: "已录用" },
+      authors: "Chan, P. C. H., &amp; <b>Wu, W.</b>",
+      title: "Does Greenwashing Predict Penalties? Evidence from Chinese Listed Companies&rsquo; Environmental Disclosures",
+      venue: "Fordham Environmental Law Review", detail: "Vol. 38 (forthcoming)",
+      badges: ["Law review"],
+      role: { en: "Second author", zh: "第二作者" } },
+
     { year: 2026, date: { en: "Dec 2026", zh: "2026 年 12 月" },
       authors: "Wang, Z., &amp; <b>Wu, W.</b>",
       title: "Beyond the Liberal Legal Subject: Relational Responsibility, Relational Autonomy, and the Sealing of Minor Criminal Records in China",
@@ -154,7 +161,7 @@ const SITE = {
       authors: "Tun, X., Lin, R., Luo, T., &amp; <b>Wu, W.</b>",
       title: "Between Punishment and Reintegration: Empirical Reflections on Parole Practices in China",
       venue: "Sage Open", detail: "16(1): 21582440251414931",
-      badges: ["SSCI · Q1", "Top 4%"],
+      badges: ["SSCI · Q1", "Top 4%"], cites: 1,
       role: { en: "Corresponding author", zh: "通讯作者" },
       url: "https://doi.org/10.1177/21582440251414931",
       pdf: "assets/papers/sageopen-2026-between-punishment-and-reintegration.pdf" },
@@ -172,7 +179,7 @@ const SITE = {
       authors: "<b>Wu, W.</b>, &amp; Lin, X.",
       title: "Access to Technology, Access to Justice: China&rsquo;s Artificial Intelligence Application in Criminal Proceedings",
       venue: "International Journal of Law, Crime and Justice", detail: "81: 100741",
-      badges: ["SSCI · Law Q1", "Top 19%"], cites: 44,
+      badges: ["SSCI · Law Q1", "Top 19%"], cites: 47,
       role: { en: "First author", zh: "第一作者" }, lead: true,
       url: "https://doi.org/10.1016/j.ijlcj.2025.100741",
       pdf: "assets/papers/ijlcj-2025-access-to-technology.pdf" },
@@ -366,8 +373,8 @@ const SITE = {
       { en: "Youth Editorial Board Member, <i>Journal of Zhejiang Gongshang University</i> (inaugural board, 2026&ndash;2029), <i>Science and Technology Management Research</i> (inaugural board, 2026&ndash;2028), and <i>Law, Ethics &amp; Technology</i> (2025&ndash;2028)", zh: "青年编委，《浙江工商大学学报》（首届，2026&ndash;2029）、《科技管理研究》（首届，2026&ndash;2028）、<i>Law, Ethics &amp; Technology</i>（2025&ndash;2028）" },
     ],
     reviewing: {
-      en: "Peer reviewer for <i>Law and Society Review</i>, <i>Journal of Contemporary Asia</i>, <i>China Information</i>, <i>International Journal of Law, Crime and Justice</i>, <i>Law, Probability and Risk</i>, <i>Humanities &amp; Social Sciences Communications</i>, <i>Frontiers in Psychology</i>, <i>Journal of Knowledge Economy</i>, <i>Journal of Global Information Management</i>, <i>Frontiers in Public Health</i>, <i>Frontiers in Environmental Science</i>, <i>Frontiers in Big Data</i>, <i>Frontiers in Human Dynamics</i>, <i>Social Sciences &amp; Humanities Open</i>, <i>The Journal of Criminal Law</i>, <i>Law, Ethics and Technology</i>, and <i>Sun Yat-sen University Law Review</i>.",
-      zh: "担任 <i>Law and Society Review</i>（SSCI Q1）、<i>Journal of Contemporary Asia</i>（SSCI Q1）、<i>China Information</i>（SSCI Q1）、<i>International Journal of Law, Crime and Justice</i>（SSCI Q1）、<i>Law, Probability and Risk</i>（SSCI Q1）、<i>Humanities &amp; Social Sciences Communications</i>（SSCI Q1）、<i>Frontiers in Psychology</i>（SSCI Q1）、<i>Journal of Knowledge Economy</i>（SSCI Q1）、<i>Journal of Global Information Management</i>（SSCI Q1）、<i>Frontiers in Public Health</i>（SSCI Q1）、<i>Frontiers in Environmental Science</i>（SCIE Q1）、<i>Frontiers in Big Data</i>（ESCI Q2）、<i>Frontiers in Human Dynamics</i>（ESCI）、<i>Social Sciences &amp; Humanities Open</i>（Scopus）、<i>The Journal of Criminal Law</i>（Scopus）、<i>Law, Ethics and Technology</i>（Scopus）、《中山大学法律评论》（CSSCI 集刊）外审专家。",
+      en: "Peer reviewer for <i>Law and Society Review</i>, <i>The Chinese Journal of Comparative Law</i>, <i>Applied Economics Letters</i>, <i>Journal of Contemporary Asia</i>, <i>China Information</i>, <i>International Journal of Law, Crime and Justice</i>, <i>Law, Probability and Risk</i>, <i>Humanities &amp; Social Sciences Communications</i>, <i>Frontiers in Psychology</i>, <i>Journal of Knowledge Economy</i>, <i>Journal of Global Information Management</i>, <i>Frontiers in Public Health</i>, <i>Frontiers in Environmental Science</i>, <i>Frontiers in Big Data</i>, <i>Frontiers in Artificial Intelligence</i>, <i>Frontiers in Human Dynamics</i>, <i>Social Sciences &amp; Humanities Open</i>, <i>The Journal of Criminal Law</i>, <i>Law, Ethics and Technology</i>, and <i>Sun Yat-sen University Law Review</i>.",
+      zh: "担任 <i>Law and Society Review</i>（SSCI Q1）、<i>The Chinese Journal of Comparative Law</i>、<i>Applied Economics Letters</i>、<i>Journal of Contemporary Asia</i>（SSCI Q1）、<i>China Information</i>（SSCI Q1）、<i>International Journal of Law, Crime and Justice</i>（SSCI Q1）、<i>Law, Probability and Risk</i>（SSCI Q1）、<i>Humanities &amp; Social Sciences Communications</i>（SSCI Q1）、<i>Frontiers in Psychology</i>（SSCI Q1）、<i>Journal of Knowledge Economy</i>（SSCI Q1）、<i>Journal of Global Information Management</i>（SSCI Q1）、<i>Frontiers in Public Health</i>（SSCI Q1）、<i>Frontiers in Environmental Science</i>（SCIE Q1）、<i>Frontiers in Big Data</i>（ESCI Q2）、<i>Frontiers in Artificial Intelligence</i>、<i>Frontiers in Human Dynamics</i>（ESCI）、<i>Social Sciences &amp; Humanities Open</i>（Scopus）、<i>The Journal of Criminal Law</i>（Scopus）、<i>Law, Ethics and Technology</i>（Scopus）、《中山大学法律评论》（CSSCI 集刊）外审专家。",
     },
     memberships: {
       en: "Committee Member, Computational Law Branch, China Computer Federation (CCF) (2026&ndash;present). Member of the American Law and Society Association, the Asian Law and Society Association, the British Society of Legal Scholars, and the European China Law Studies Association.",
