@@ -265,7 +265,7 @@ const SITE = {
                zh: "日本虚拟货币犯罪的司法治理机制研究" },
       org: { en: "Shanghai Center for Japan Studies (Shanghai Foreign Affairs Office)",
              zh: "上海日本研究交流中心（上海市外办主管）委托课题" },
-      period: "2026.05&ndash;2026.12", status: { en: "Ongoing", zh: "在研" } },
+      period: "2026.05&ndash;2026.12", status: { en: "Completed (Excellent)", zh: "优秀结项" } },
     { role: { en: "Principal Investigator", zh: "主持人" }, pi: true,
       title: { en: "Research on Sentencing Systems from the Perspective of Digital Technology: Evidence from the Guangdong-Hong Kong-Macao Greater Bay Area",
                zh: "数字技术视角下的量刑制度研究" },
